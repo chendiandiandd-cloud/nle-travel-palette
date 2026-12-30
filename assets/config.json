@@ -1,0 +1,62 @@
+{
+  "size": [
+    1600,
+    800
+  ],
+  "frames": 924,
+  "fps": 30,
+  "words": [
+    "15  PM|海岸",
+    "18  PM|林间",
+    "Forest  green",
+    "Crimson",
+    "Beige",
+    "远行",
+    "Moss  yellow",
+    "まっている",
+    "Sky  blue",
+    "Deep  blue",
+    "Warm  light",
+    "Silver  gray",
+    "Ice  blue",
+    "Cherry  red",
+    "Snow  blue",
+    "Prairie  yellow"
+  ],
+  "name": "沿途取色旅行卡",
+  "slug": "nle-travel-palette",
+  "qa": [
+    42,
+    148,
+    320,
+    497,
+    649,
+    899
+  ],
+  "slots": 17,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
